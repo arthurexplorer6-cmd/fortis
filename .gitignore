@@ -1,0 +1,19 @@
+# Candle data (large JSON files — fetched at runtime)
+data/candles/
+*.candles.json
+
+# Node
+node_modules/
+package-lock.json
+
+# Runtime state
+*-state.json
+HEARTBEAT_STATE.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*

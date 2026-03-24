@@ -1,0 +1,117 @@
+{
+  "system_version": "RG4_PROD_v1.0",
+  "created": "2026-03-22T13:02:00Z",
+  "source": "Paper trade batch #1 analysis (10 trades, 0/10 profitable, RG3 100% correct blocking)",
+  "regime_gates": {
+    "global_trading_enabled": true,
+    "allow_manual_override": false,
+    "regime_definitions": {
+      "BEARISH": {
+        "price_action": "BELOW_MA200",
+        "momentum": "NEGATIVE",
+        "allowed_directions": ["SHORT"],
+        "blocked_directions": ["LONG"]
+      },
+      "NEUTRAL": {
+        "price_action": "CONSOLIDATING",
+        "momentum": "FLAT",
+        "allowed_directions": ["LONG", "SHORT"],
+        "blocked_directions": []
+      },
+      "OVERSOLD": {
+        "price_action": "EXTENSION_DOWN",
+        "momentum": "DIVERGENCE_POSITIVE",
+        "allowed_directions": ["LONG"],
+        "blocked_directions": ["SHORT"]
+      }
+    },
+    "hard_blocks": {
+      "block_all_if_volatility_spike": true,
+      "block_longs_if_regime_bearish": true,
+      "block_counter_trend_if_regime_bearish": true
+    }
+  },
+  "position_limits": {
+    "max_concurrent_positions_total": 5,
+    "correlation_groups": [
+      {
+        "group_id": "L1_BTC_BETA",
+        "assets": ["BTC", "ETH", "SOL", "SUI", "AVAX"],
+        "max_concurrent_correlated": 2,
+        "max_notional_exposure_pct": 10
+      },
+      {
+        "group_id": "DEFI",
+        "assets": ["LINK", "UNI", "AAVE", "ATOM"],
+        "max_concurrent_correlated": 2,
+        "max_notional_exposure_pct": 10
+      },
+      {
+        "group_id": "MEME",
+        "assets": ["DOGE", "PEPE", "WIF", "BONK"],
+        "max_concurrent_correlated": 1,
+        "max_notional_exposure_pct": 5
+      }
+    ],
+    "sizing_by_regime": {
+      "BEARISH_SHORTS": 1.0,
+      "BEARISH_LONGS": 0,
+      "NEUTRAL": 1.0,
+      "OVERSOLD": 1.5,
+      "BULLISH": 2.0
+    }
+  },
+  "signal_filters": {
+    "falso_rompimiento": {
+      "strategy_type": "COUNTER_TREND",
+      "allowed_regimes": ["NEUTRAL", "OVERSOLD"],
+      "blocked_regimes": ["BEARISH", "BULLISH"],
+      "min_convergence_grade": "A",
+      "notes": "Validated: 0/10 profitable in bearish regime despite A/A+ grades"
+    },
+    "trend_follow": {
+      "strategy_type": "MOMENTUM",
+      "allowed_regimes": ["BULLISH"],
+      "blocked_regimes": ["BEARISH", "NEUTRAL"],
+      "min_convergence_grade": "B+"
+    }
+  },
+  "stop_calibration": {
+    "min_timeframe": "4h",
+    "timeframe_rules": {
+      "1h": {
+        "allowed": false,
+        "reason": "Avg stop distance 0.73% = within noise. 3/5 1h trades stopped first in batch."
+      },
+      "4h": {
+        "allowed": true,
+        "min_stop_distance_pct": 2.0
+      },
+      "1d": {
+        "allowed": true,
+        "min_stop_distance_pct": 3.5
+      }
+    },
+    "atr_multiplier_min": 1.5
+  },
+  "fng_thresholds": {
+    "long_entry_min": 15,
+    "short_entry_max": 75,
+    "global_halt_below": 5,
+    "global_halt_above": 95,
+    "actions": {
+      "below_15": "BLOCK_ALL_LONGS",
+      "below_5": "CLOSE_ALL_POSITIONS",
+      "above_75": "BLOCK_ALL_SHORTS",
+      "above_95": "CLOSE_ALL_POSITIONS"
+    }
+  },
+  "lessons_applied": [
+    "REGIME > SIGNAL: convergence grade measures pattern integrity, not market expectancy",
+    "10 correlated longs = single BTC beta position → max 2 per correlation group",
+    "1h timeframe stops too tight for current vol → 4h minimum",
+    "FNG < 15 = no longs, period (validated at FNG 10-28 range)",
+    "Counter-trend strategies need neutral/oversold regime, bearish = trap",
+    "Manual overrides of regime gates destroy edge systematically"
+  ]
+}

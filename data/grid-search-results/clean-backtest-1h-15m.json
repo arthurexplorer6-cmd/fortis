@@ -1,0 +1,758 @@
+{
+  "SOL-1h": {
+    "raw": {
+      "n": 174,
+      "winRate": 31,
+      "avgR": 0.133,
+      "pf": 1.145,
+      "totalPnl": 19.82,
+      "maxDD": 14.08,
+      "expectancy": 0.114,
+      "sharpe": 0.058
+    },
+    "atr_only": {
+      "n": 114,
+      "winRate": 37.7,
+      "avgR": 0.052,
+      "pf": 0.943,
+      "totalPnl": -6.78,
+      "maxDD": 33.68,
+      "expectancy": -0.059,
+      "sharpe": -0.034
+    },
+    "full_corrected": {
+      "n": 114,
+      "winRate": 37.7,
+      "avgR": 0.052,
+      "pf": 0.943,
+      "totalPnl": -6.78,
+      "maxDD": 33.68,
+      "expectancy": -0.059,
+      "sharpe": -0.034
+    },
+    "full_longs_only": {
+      "n": 86,
+      "winRate": 36,
+      "avgR": 0.055,
+      "pf": 1.019,
+      "totalPnl": 1.63,
+      "maxDD": 26.72,
+      "expectancy": 0.019,
+      "sharpe": 0.012
+    }
+  },
+  "SOL-15m": {
+    "raw": {
+      "n": 105,
+      "winRate": 25.7,
+      "avgR": -0.301,
+      "pf": 0.474,
+      "totalPnl": -28.97,
+      "maxDD": 29.67,
+      "expectancy": -0.276,
+      "sharpe": -0.476
+    },
+    "atr_only": {
+      "n": 69,
+      "winRate": 34.8,
+      "avgR": 0.03,
+      "pf": 0.908,
+      "totalPnl": -3.18,
+      "maxDD": 10.55,
+      "expectancy": -0.046,
+      "sharpe": -0.068
+    },
+    "full_corrected": {
+      "n": 69,
+      "winRate": 34.8,
+      "avgR": 0.03,
+      "pf": 0.908,
+      "totalPnl": -3.18,
+      "maxDD": 10.55,
+      "expectancy": -0.046,
+      "sharpe": -0.068
+    },
+    "full_longs_only": {
+      "n": 56,
+      "winRate": 33.9,
+      "avgR": 0.026,
+      "pf": 0.921,
+      "totalPnl": -2.12,
+      "maxDD": 12.33,
+      "expectancy": -0.038,
+      "sharpe": -0.064
+    }
+  },
+  "DOGE-1h": {
+    "raw": {
+      "n": 170,
+      "winRate": 27.6,
+      "avgR": -0.051,
+      "pf": 1.108,
+      "totalPnl": 15.68,
+      "maxDD": 22.14,
+      "expectancy": 0.092,
+      "sharpe": 0.043
+    },
+    "atr_only": {
+      "n": 109,
+      "winRate": 30.3,
+      "avgR": 0.057,
+      "pf": 1.185,
+      "totalPnl": 20.84,
+      "maxDD": 32.18,
+      "expectancy": 0.191,
+      "sharpe": 0.093
+    },
+    "full_corrected": {
+      "n": 109,
+      "winRate": 30.3,
+      "avgR": 0.057,
+      "pf": 1.185,
+      "totalPnl": 20.84,
+      "maxDD": 32.18,
+      "expectancy": 0.191,
+      "sharpe": 0.093
+    },
+    "full_longs_only": {
+      "n": 95,
+      "winRate": 23.2,
+      "avgR": -0.092,
+      "pf": 0.721,
+      "totalPnl": -34.68,
+      "maxDD": 47.09,
+      "expectancy": -0.365,
+      "sharpe": -0.203
+    }
+  },
+  "DOGE-15m": {
+    "raw": {
+      "n": 239,
+      "winRate": 27.2,
+      "avgR": -0.046,
+      "pf": 0.798,
+      "totalPnl": -24.4,
+      "maxDD": 30.23,
+      "expectancy": -0.102,
+      "sharpe": -0.086
+    },
+    "atr_only": {
+      "n": 148,
+      "winRate": 31.1,
+      "avgR": -0.022,
+      "pf": 0.857,
+      "totalPnl": -12.22,
+      "maxDD": 26.95,
+      "expectancy": -0.083,
+      "sharpe": -0.076
+    },
+    "full_corrected": {
+      "n": 148,
+      "winRate": 31.1,
+      "avgR": -0.022,
+      "pf": 0.857,
+      "totalPnl": -12.22,
+      "maxDD": 26.95,
+      "expectancy": -0.083,
+      "sharpe": -0.076
+    },
+    "full_longs_only": {
+      "n": 117,
+      "winRate": 29.9,
+      "avgR": -0.084,
+      "pf": 0.747,
+      "totalPnl": -18.62,
+      "maxDD": 21.47,
+      "expectancy": -0.159,
+      "sharpe": -0.164
+    }
+  },
+  "NEAR-1h": {
+    "raw": {
+      "n": 189,
+      "winRate": 23.3,
+      "avgR": -0.199,
+      "pf": 0.588,
+      "totalPnl": -88.72,
+      "maxDD": 90.83,
+      "expectancy": -0.469,
+      "sharpe": -0.231
+    },
+    "atr_only": {
+      "n": 130,
+      "winRate": 19.2,
+      "avgR": -0.399,
+      "pf": 0.41,
+      "totalPnl": -106.52,
+      "maxDD": 107.66,
+      "expectancy": -0.819,
+      "sharpe": -0.447
+    },
+    "full_corrected": {
+      "n": 129,
+      "winRate": 19.4,
+      "avgR": -0.395,
+      "pf": 0.415,
+      "totalPnl": -104.35,
+      "maxDD": 105.5,
+      "expectancy": -0.809,
+      "sharpe": -0.441
+    },
+    "full_longs_only": {
+      "n": 95,
+      "winRate": 22.1,
+      "avgR": -0.209,
+      "pf": 0.562,
+      "totalPnl": -57.75,
+      "maxDD": 66.77,
+      "expectancy": -0.608,
+      "sharpe": -0.352
+    }
+  },
+  "NEAR-15m": {
+    "raw": {
+      "n": 266,
+      "winRate": 22.2,
+      "avgR": -0.243,
+      "pf": 0.612,
+      "totalPnl": -65.4,
+      "maxDD": 82.78,
+      "expectancy": -0.246,
+      "sharpe": -0.174
+    },
+    "atr_only": {
+      "n": 179,
+      "winRate": 25.1,
+      "avgR": -0.276,
+      "pf": 0.533,
+      "totalPnl": -65.73,
+      "maxDD": 72.59,
+      "expectancy": -0.367,
+      "sharpe": -0.282
+    },
+    "full_corrected": {
+      "n": 179,
+      "winRate": 25.1,
+      "avgR": -0.276,
+      "pf": 0.533,
+      "totalPnl": -65.73,
+      "maxDD": 72.59,
+      "expectancy": -0.367,
+      "sharpe": -0.282
+    },
+    "full_longs_only": {
+      "n": 133,
+      "winRate": 28.6,
+      "avgR": -0.096,
+      "pf": 0.852,
+      "totalPnl": -14.33,
+      "maxDD": 38.47,
+      "expectancy": -0.108,
+      "sharpe": -0.078
+    }
+  },
+  "ARB-1h": {
+    "raw": {
+      "n": 196,
+      "winRate": 25,
+      "avgR": -0.223,
+      "pf": 0.713,
+      "totalPnl": -59.56,
+      "maxDD": 80.94,
+      "expectancy": -0.304,
+      "sharpe": -0.143
+    },
+    "atr_only": {
+      "n": 113,
+      "winRate": 27.4,
+      "avgR": -0.086,
+      "pf": 0.889,
+      "totalPnl": -14.38,
+      "maxDD": 50.87,
+      "expectancy": -0.127,
+      "sharpe": -0.063
+    },
+    "full_corrected": {
+      "n": 113,
+      "winRate": 27.4,
+      "avgR": -0.086,
+      "pf": 0.889,
+      "totalPnl": -14.38,
+      "maxDD": 50.87,
+      "expectancy": -0.127,
+      "sharpe": -0.063
+    },
+    "full_longs_only": {
+      "n": 90,
+      "winRate": 20,
+      "avgR": -0.288,
+      "pf": 0.58,
+      "totalPnl": -51.79,
+      "maxDD": 66.63,
+      "expectancy": -0.575,
+      "sharpe": -0.348
+    }
+  },
+  "ARB-15m": {
+    "raw": {
+      "n": 274,
+      "winRate": 21.9,
+      "avgR": -0.222,
+      "pf": 0.621,
+      "totalPnl": -57.38,
+      "maxDD": 72.38,
+      "expectancy": -0.209,
+      "sharpe": -0.164
+    },
+    "atr_only": {
+      "n": 181,
+      "winRate": 24.9,
+      "avgR": -0.226,
+      "pf": 0.577,
+      "totalPnl": -51.14,
+      "maxDD": 66.32,
+      "expectancy": -0.283,
+      "sharpe": -0.236
+    },
+    "full_corrected": {
+      "n": 181,
+      "winRate": 24.9,
+      "avgR": -0.226,
+      "pf": 0.577,
+      "totalPnl": -51.14,
+      "maxDD": 66.32,
+      "expectancy": -0.283,
+      "sharpe": -0.236
+    },
+    "full_longs_only": {
+      "n": 130,
+      "winRate": 25.4,
+      "avgR": -0.158,
+      "pf": 0.519,
+      "totalPnl": -44.19,
+      "maxDD": 49.38,
+      "expectancy": -0.34,
+      "sharpe": -0.342
+    }
+  },
+  "TIA-1h": {
+    "raw": {
+      "n": 178,
+      "winRate": 29.2,
+      "avgR": 0.017,
+      "pf": 1.059,
+      "totalPnl": 10.19,
+      "maxDD": 31.14,
+      "expectancy": 0.057,
+      "sharpe": 0.024
+    },
+    "atr_only": {
+      "n": 120,
+      "winRate": 32.5,
+      "avgR": 0.009,
+      "pf": 0.903,
+      "totalPnl": -13.41,
+      "maxDD": 48.51,
+      "expectancy": -0.112,
+      "sharpe": -0.053
+    },
+    "full_corrected": {
+      "n": 120,
+      "winRate": 32.5,
+      "avgR": 0.009,
+      "pf": 0.903,
+      "totalPnl": -13.41,
+      "maxDD": 48.51,
+      "expectancy": -0.112,
+      "sharpe": -0.053
+    },
+    "full_longs_only": {
+      "n": 94,
+      "winRate": 27.7,
+      "avgR": -0.108,
+      "pf": 0.715,
+      "totalPnl": -33.74,
+      "maxDD": 56.79,
+      "expectancy": -0.359,
+      "sharpe": -0.207
+    }
+  },
+  "TIA-15m": {
+    "raw": {
+      "n": 255,
+      "winRate": 25.5,
+      "avgR": -0.072,
+      "pf": 0.799,
+      "totalPnl": -28.3,
+      "maxDD": 57.37,
+      "expectancy": -0.111,
+      "sharpe": -0.079
+    },
+    "atr_only": {
+      "n": 168,
+      "winRate": 28,
+      "avgR": 0.034,
+      "pf": 0.951,
+      "totalPnl": -4.54,
+      "maxDD": 25.4,
+      "expectancy": -0.027,
+      "sharpe": -0.021
+    },
+    "full_corrected": {
+      "n": 168,
+      "winRate": 28,
+      "avgR": 0.034,
+      "pf": 0.951,
+      "totalPnl": -4.54,
+      "maxDD": 25.4,
+      "expectancy": -0.027,
+      "sharpe": -0.021
+    },
+    "full_longs_only": {
+      "n": 126,
+      "winRate": 27.8,
+      "avgR": 0.024,
+      "pf": 0.882,
+      "totalPnl": -9.48,
+      "maxDD": 25.62,
+      "expectancy": -0.075,
+      "sharpe": -0.065
+    }
+  },
+  "BTC-1h": {
+    "raw": {
+      "n": 142,
+      "winRate": 28.9,
+      "avgR": -0.054,
+      "pf": 0.931,
+      "totalPnl": -6.82,
+      "maxDD": 19.81,
+      "expectancy": -0.048,
+      "sharpe": -0.031
+    },
+    "atr_only": {
+      "n": 99,
+      "winRate": 33.3,
+      "avgR": -0.067,
+      "pf": 0.89,
+      "totalPnl": -9.43,
+      "maxDD": 27.22,
+      "expectancy": -0.095,
+      "sharpe": -0.069
+    },
+    "full_corrected": {
+      "n": 99,
+      "winRate": 33.3,
+      "avgR": -0.067,
+      "pf": 0.89,
+      "totalPnl": -9.43,
+      "maxDD": 27.22,
+      "expectancy": -0.095,
+      "sharpe": -0.069
+    },
+    "full_longs_only": {
+      "n": 75,
+      "winRate": 30.7,
+      "avgR": -0.158,
+      "pf": 0.702,
+      "totalPnl": -19.66,
+      "maxDD": 27.83,
+      "expectancy": -0.262,
+      "sharpe": -0.242
+    }
+  },
+  "BTC-15m": {
+    "raw": {
+      "n": 100,
+      "winRate": 29,
+      "avgR": -0.127,
+      "pf": 0.559,
+      "totalPnl": -17.92,
+      "maxDD": 18.52,
+      "expectancy": -0.179,
+      "sharpe": -0.375
+    },
+    "atr_only": {
+      "n": 66,
+      "winRate": 25.8,
+      "avgR": -0.193,
+      "pf": 0.463,
+      "totalPnl": -16.45,
+      "maxDD": 16.78,
+      "expectancy": -0.249,
+      "sharpe": -0.604
+    },
+    "full_corrected": {
+      "n": 66,
+      "winRate": 25.8,
+      "avgR": -0.193,
+      "pf": 0.463,
+      "totalPnl": -16.45,
+      "maxDD": 16.78,
+      "expectancy": -0.249,
+      "sharpe": -0.604
+    },
+    "full_longs_only": {
+      "n": 47,
+      "winRate": 25.5,
+      "avgR": -0.111,
+      "pf": 0.648,
+      "totalPnl": -6.9,
+      "maxDD": 7.16,
+      "expectancy": -0.147,
+      "sharpe": -0.39
+    }
+  },
+  "ETH-1h": {
+    "raw": {
+      "n": 153,
+      "winRate": 30.7,
+      "avgR": 0.05,
+      "pf": 0.987,
+      "totalPnl": -1.59,
+      "maxDD": 24.03,
+      "expectancy": -0.01,
+      "sharpe": -0.006
+    },
+    "atr_only": {
+      "n": 107,
+      "winRate": 28,
+      "avgR": 0.004,
+      "pf": 0.938,
+      "totalPnl": -7.08,
+      "maxDD": 28.03,
+      "expectancy": -0.066,
+      "sharpe": -0.036
+    },
+    "full_corrected": {
+      "n": 107,
+      "winRate": 28,
+      "avgR": -0.023,
+      "pf": 0.919,
+      "totalPnl": -9.31,
+      "maxDD": 30.27,
+      "expectancy": -0.087,
+      "sharpe": -0.048
+    },
+    "full_longs_only": {
+      "n": 83,
+      "winRate": 31.3,
+      "avgR": -0.066,
+      "pf": 0.739,
+      "totalPnl": -25.07,
+      "maxDD": 37.22,
+      "expectancy": -0.302,
+      "sharpe": -0.201
+    }
+  },
+  "ETH-15m": {
+    "raw": {
+      "n": 104,
+      "winRate": 16.3,
+      "avgR": -0.388,
+      "pf": 0.371,
+      "totalPnl": -33.63,
+      "maxDD": 33.88,
+      "expectancy": -0.323,
+      "sharpe": -0.642
+    },
+    "atr_only": {
+      "n": 66,
+      "winRate": 24.2,
+      "avgR": -0.195,
+      "pf": 0.588,
+      "totalPnl": -16.22,
+      "maxDD": 19.22,
+      "expectancy": -0.246,
+      "sharpe": -0.409
+    },
+    "full_corrected": {
+      "n": 66,
+      "winRate": 24.2,
+      "avgR": -0.195,
+      "pf": 0.588,
+      "totalPnl": -16.22,
+      "maxDD": 19.22,
+      "expectancy": -0.246,
+      "sharpe": -0.409
+    },
+    "full_longs_only": {
+      "n": 36,
+      "winRate": 25,
+      "avgR": -0.104,
+      "pf": 0.736,
+      "totalPnl": -4.93,
+      "maxDD": 9.14,
+      "expectancy": -0.137,
+      "sharpe": -0.302
+    }
+  },
+  "ZEC-1h": {
+    "raw": {
+      "n": 160,
+      "winRate": 32.5,
+      "avgR": 0.129,
+      "pf": 1.051,
+      "totalPnl": 9.95,
+      "maxDD": 39.94,
+      "expectancy": 0.062,
+      "sharpe": 0.023
+    },
+    "atr_only": {
+      "n": 105,
+      "winRate": 38.1,
+      "avgR": 0.06,
+      "pf": 1.2,
+      "totalPnl": 26.32,
+      "maxDD": 34.89,
+      "expectancy": 0.251,
+      "sharpe": 0.1
+    },
+    "full_corrected": {
+      "n": 105,
+      "winRate": 37.1,
+      "avgR": 0.035,
+      "pf": 1.114,
+      "totalPnl": 15.28,
+      "maxDD": 34.89,
+      "expectancy": 0.146,
+      "sharpe": 0.059
+    },
+    "full_longs_only": {
+      "n": 97,
+      "winRate": 27.8,
+      "avgR": -0.186,
+      "pf": 0.611,
+      "totalPnl": -55.99,
+      "maxDD": 77.26,
+      "expectancy": -0.577,
+      "sharpe": -0.284
+    }
+  },
+  "ZEC-15m": {
+    "raw": {
+      "n": 249,
+      "winRate": 25.3,
+      "avgR": -0.14,
+      "pf": 0.794,
+      "totalPnl": -31.19,
+      "maxDD": 42.46,
+      "expectancy": -0.125,
+      "sharpe": -0.084
+    },
+    "atr_only": {
+      "n": 169,
+      "winRate": 27.8,
+      "avgR": -0.159,
+      "pf": 0.671,
+      "totalPnl": -38.22,
+      "maxDD": 42.03,
+      "expectancy": -0.226,
+      "sharpe": -0.183
+    },
+    "full_corrected": {
+      "n": 169,
+      "winRate": 27.8,
+      "avgR": -0.159,
+      "pf": 0.671,
+      "totalPnl": -38.22,
+      "maxDD": 42.03,
+      "expectancy": -0.226,
+      "sharpe": -0.183
+    },
+    "full_longs_only": {
+      "n": 130,
+      "winRate": 24.6,
+      "avgR": -0.206,
+      "pf": 0.591,
+      "totalPnl": -41.15,
+      "maxDD": 47.69,
+      "expectancy": -0.317,
+      "sharpe": -0.278
+    }
+  },
+  "TAO-1h": {
+    "raw": {
+      "n": 202,
+      "winRate": 28.7,
+      "avgR": 0.006,
+      "pf": 0.906,
+      "totalPnl": -20.92,
+      "maxDD": 35.86,
+      "expectancy": -0.104,
+      "sharpe": -0.04
+    },
+    "atr_only": {
+      "n": 141,
+      "winRate": 31.2,
+      "avgR": -0.158,
+      "pf": 0.706,
+      "totalPnl": -56.89,
+      "maxDD": 74.37,
+      "expectancy": -0.403,
+      "sharpe": -0.176
+    },
+    "full_corrected": {
+      "n": 142,
+      "winRate": 29.6,
+      "avgR": -0.187,
+      "pf": 0.666,
+      "totalPnl": -67.54,
+      "maxDD": 77.13,
+      "expectancy": -0.476,
+      "sharpe": -0.207
+    },
+    "full_longs_only": {
+      "n": 106,
+      "winRate": 26.4,
+      "avgR": -0.065,
+      "pf": 0.813,
+      "totalPnl": -28.01,
+      "maxDD": 84.53,
+      "expectancy": -0.264,
+      "sharpe": -0.111
+    }
+  },
+  "TAO-15m": {
+    "raw": {
+      "n": 152,
+      "winRate": 26.3,
+      "avgR": -0.03,
+      "pf": 0.892,
+      "totalPnl": -12.01,
+      "maxDD": 26.82,
+      "expectancy": -0.079,
+      "sharpe": -0.054
+    },
+    "atr_only": {
+      "n": 96,
+      "winRate": 30.2,
+      "avgR": -0.001,
+      "pf": 1.058,
+      "totalPnl": 4.61,
+      "maxDD": 17.73,
+      "expectancy": 0.048,
+      "sharpe": 0.031
+    },
+    "full_corrected": {
+      "n": 96,
+      "winRate": 30.2,
+      "avgR": -0.001,
+      "pf": 1.058,
+      "totalPnl": 4.61,
+      "maxDD": 17.73,
+      "expectancy": 0.048,
+      "sharpe": 0.031
+    },
+    "full_longs_only": {
+      "n": 71,
+      "winRate": 36.6,
+      "avgR": 0.346,
+      "pf": 1.534,
+      "totalPnl": 26.05,
+      "maxDD": 12.5,
+      "expectancy": 0.367,
+      "sharpe": 0.275
+    }
+  }
+}

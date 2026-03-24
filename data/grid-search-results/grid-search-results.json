@@ -1,0 +1,2063 @@
+{
+  "timestamp": "2026-03-24T00:52:57.488Z",
+  "results": {
+    "SOL-1d/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3.5,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 18,
+        "wr": 38.9,
+        "pnl": 49.73,
+        "pf": 2.153,
+        "maxDD": 38.89,
+        "avgPnl": 2.763
+      }
+    },
+    "SOL-1d/envolvente": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 4,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 4,
+        "wr": 50,
+        "pnl": 58.47,
+        "pf": 4.182,
+        "maxDD": 18.37,
+        "avgPnl": 14.616
+      }
+    },
+    "SOL-1d/pinzas": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 3,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 3,
+        "wr": 66.7,
+        "pnl": 31.16,
+        "pf": 6.208,
+        "maxDD": 5.98,
+        "avgPnl": 10.388
+      }
+    },
+    "SOL-1d/estrella": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 4,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 5,
+        "wr": 80,
+        "pnl": 70.73,
+        "pf": 44.831,
+        "maxDD": 1.61,
+        "avgPnl": 14.146
+      }
+    },
+    "SOL-1d/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 2,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 6,
+        "wr": 50,
+        "pnl": 39.97,
+        "pf": 5.202,
+        "maxDD": 5.88,
+        "avgPnl": 6.662
+      }
+    },
+    "SOL-1d/pullback_largo": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 8,
+        "wr": 12.5,
+        "pnl": -15.05,
+        "pf": 0.482,
+        "maxDD": 23.3,
+        "avgPnl": -1.881
+      }
+    },
+    "SOL-1d/pullback_corto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 3,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 6,
+        "wr": 50,
+        "pnl": 28.37,
+        "pf": 2.807,
+        "maxDD": 12.6,
+        "avgPnl": 4.729
+      }
+    },
+    "DOGE-1d/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 3.5,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 7,
+        "wr": 42.9,
+        "pnl": 42.32,
+        "pf": 3.555,
+        "maxDD": 16.57,
+        "avgPnl": 6.045
+      }
+    },
+    "DOGE-1d/envolvente": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for envolvente on DOGE-1d"
+    },
+    "DOGE-1d/pinzas": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pinzas on DOGE-1d"
+    },
+    "DOGE-1d/estrella": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for estrella on DOGE-1d"
+    },
+    "DOGE-1d/pullback_perfecto": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pullback_perfecto on DOGE-1d"
+    },
+    "DOGE-1d/pullback_largo": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pullback_largo on DOGE-1d"
+    },
+    "DOGE-1d/pullback_corto": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pullback_corto on DOGE-1d"
+    },
+    "NEAR-1d/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3.5,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 15,
+        "wr": 33.3,
+        "pnl": 21.18,
+        "pf": 1.374,
+        "maxDD": 38.31,
+        "avgPnl": 1.412
+      }
+    },
+    "NEAR-1d/envolvente": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for envolvente on NEAR-1d"
+    },
+    "NEAR-1d/pinzas": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pinzas on NEAR-1d"
+    },
+    "NEAR-1d/estrella": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for estrella on NEAR-1d"
+    },
+    "NEAR-1d/pullback_perfecto": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 5,
+        "wr": 20,
+        "pnl": -1.83,
+        "pf": 0.912,
+        "maxDD": 17.22,
+        "avgPnl": -0.365
+      }
+    },
+    "NEAR-1d/pullback_largo": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pullback_largo on NEAR-1d"
+    },
+    "NEAR-1d/pullback_corto": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 5,
+        "wr": 20,
+        "pnl": -3.68,
+        "pf": 0.858,
+        "maxDD": 25.88,
+        "avgPnl": -0.735
+      }
+    },
+    "ARB-1d/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 2,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 4,
+        "wr": 75,
+        "pnl": 14.25,
+        "pf": 4.346,
+        "maxDD": 4.26,
+        "avgPnl": 3.563
+      }
+    },
+    "ARB-1d/envolvente": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for envolvente on ARB-1d"
+    },
+    "ARB-1d/pinzas": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pinzas on ARB-1d"
+    },
+    "ARB-1d/estrella": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for estrella on ARB-1d"
+    },
+    "ARB-1d/pullback_perfecto": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pullback_perfecto on ARB-1d"
+    },
+    "ARB-1d/pullback_largo": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pullback_largo on ARB-1d"
+    },
+    "ARB-1d/pullback_corto": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pullback_corto on ARB-1d"
+    },
+    "TIA-1d/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 4,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 3,
+        "wr": 100,
+        "pnl": 93.47,
+        "pf": 999,
+        "maxDD": 0,
+        "avgPnl": 31.155
+      }
+    },
+    "TIA-1d/envolvente": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for envolvente on TIA-1d"
+    },
+    "TIA-1d/pinzas": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pinzas on TIA-1d"
+    },
+    "TIA-1d/estrella": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for estrella on TIA-1d"
+    },
+    "TIA-1d/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 2.5,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 4,
+        "wr": 75,
+        "pnl": 62.9,
+        "pf": 6.868,
+        "maxDD": 10.72,
+        "avgPnl": 15.724
+      }
+    },
+    "TIA-1d/pullback_largo": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pullback_largo on TIA-1d"
+    },
+    "TIA-1d/pullback_corto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 4,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 4,
+        "wr": 50,
+        "pnl": 47.99,
+        "pf": 3.316,
+        "maxDD": 20.72,
+        "avgPnl": 11.998
+      }
+    },
+    "BTC-1d/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 4,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 12,
+        "wr": 41.7,
+        "pnl": 33.25,
+        "pf": 2.831,
+        "maxDD": 13.24,
+        "avgPnl": 2.771
+      }
+    },
+    "BTC-1d/envolvente": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 5,
+        "wr": 80,
+        "pnl": 26.3,
+        "pf": 5.995,
+        "maxDD": 5.26,
+        "avgPnl": 5.259
+      }
+    },
+    "BTC-1d/pinzas": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 2.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 3,
+        "wr": 66.7,
+        "pnl": 14.79,
+        "pf": 7.326,
+        "maxDD": 2.34,
+        "avgPnl": 4.93
+      }
+    },
+    "BTC-1d/estrella": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 3,
+        "wr": 0,
+        "pnl": -10.31,
+        "pf": 0,
+        "maxDD": 10.31,
+        "avgPnl": -3.438
+      }
+    },
+    "BTC-1d/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 2.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 7,
+        "wr": 28.6,
+        "pnl": 4.77,
+        "pf": 1.609,
+        "maxDD": 7.83,
+        "avgPnl": 0.681
+      }
+    },
+    "BTC-1d/pullback_largo": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 2,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 5,
+        "wr": 40,
+        "pnl": 3.07,
+        "pf": 1.614,
+        "maxDD": 3.56,
+        "avgPnl": 0.613
+      }
+    },
+    "BTC-1d/pullback_corto": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 4,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 7,
+        "wr": 28.6,
+        "pnl": -7.28,
+        "pf": 0.622,
+        "maxDD": 19.26,
+        "avgPnl": -1.041
+      }
+    },
+    "ETH-1d/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 2,
+        "direction": "both",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 3.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 12,
+        "wr": 33.3,
+        "pnl": 38.85,
+        "pf": 2.224,
+        "maxDD": 11.34,
+        "avgPnl": 3.238
+      }
+    },
+    "ETH-1d/envolvente": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 4,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 4,
+        "wr": 50,
+        "pnl": 36.96,
+        "pf": 4.469,
+        "maxDD": 9.64,
+        "avgPnl": 9.24
+      }
+    },
+    "ETH-1d/pinzas": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pinzas on ETH-1d"
+    },
+    "ETH-1d/estrella": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 2,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 3,
+        "wr": 33.3,
+        "pnl": 9.61,
+        "pf": 4.99,
+        "maxDD": 2.41,
+        "avgPnl": 3.205
+      }
+    },
+    "ETH-1d/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 4,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 3,
+        "wr": 33.3,
+        "pnl": 34.91,
+        "pf": 6.929,
+        "maxDD": 5.01,
+        "avgPnl": 11.638
+      }
+    },
+    "ETH-1d/pullback_largo": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 2,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 3,
+        "wr": 33.3,
+        "pnl": -3.71,
+        "pf": 0.071,
+        "maxDD": 3.71,
+        "avgPnl": -1.236
+      }
+    },
+    "ETH-1d/pullback_corto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 4,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 5,
+        "wr": 20,
+        "pnl": 17.11,
+        "pf": 1.646,
+        "maxDD": 25.59,
+        "avgPnl": 3.421
+      }
+    },
+    "ZEC-1d/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 4,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 3,
+        "wr": 33.3,
+        "pnl": 35.88,
+        "pf": 5.141,
+        "maxDD": 8.67,
+        "avgPnl": 11.961
+      }
+    },
+    "ZEC-1d/envolvente": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for envolvente on ZEC-1d"
+    },
+    "ZEC-1d/pinzas": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for pinzas on ZEC-1d"
+    },
+    "ZEC-1d/estrella": {
+      "status": "not_viable",
+      "bestConfig": null,
+      "note": "No config with ≥3 trades found for estrella on ZEC-1d"
+    },
+    "ZEC-1d/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 2,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 7,
+        "wr": 28.6,
+        "pnl": 32.23,
+        "pf": 2.166,
+        "maxDD": 27.64,
+        "avgPnl": 4.605
+      }
+    },
+    "ZEC-1d/pullback_largo": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 2.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 3,
+        "wr": 33.3,
+        "pnl": 0.09,
+        "pf": 1.004,
+        "maxDD": 21.38,
+        "avgPnl": 0.029
+      }
+    },
+    "ZEC-1d/pullback_corto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 4,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 6,
+        "wr": 33.3,
+        "pnl": 47.53,
+        "pf": 3.528,
+        "maxDD": 15,
+        "avgPnl": 7.921
+      }
+    },
+    "TAO-1d/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3.5,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 21,
+        "wr": 28.6,
+        "pnl": 15.96,
+        "pf": 1.199,
+        "maxDD": 48.3,
+        "avgPnl": 0.76
+      }
+    },
+    "TAO-1d/envolvente": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 4,
+        "wr": 25,
+        "pnl": -17.28,
+        "pf": 0.057,
+        "maxDD": 18.32,
+        "avgPnl": -4.319
+      }
+    },
+    "TAO-1d/pinzas": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 3,
+        "wr": 33.3,
+        "pnl": 0.11,
+        "pf": 1.009,
+        "maxDD": 12.04,
+        "avgPnl": 0.037
+      }
+    },
+    "TAO-1d/estrella": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 3.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 3,
+        "wr": 66.7,
+        "pnl": 29.22,
+        "pf": 4.916,
+        "maxDD": 7.46,
+        "avgPnl": 9.739
+      }
+    },
+    "TAO-1d/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 3,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 16,
+        "wr": 37.5,
+        "pnl": 23.96,
+        "pf": 1.489,
+        "maxDD": 21.11,
+        "avgPnl": 1.498
+      }
+    },
+    "TAO-1d/pullback_largo": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 3.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 8,
+        "wr": 37.5,
+        "pnl": 31.2,
+        "pf": 2.156,
+        "maxDD": 12.25,
+        "avgPnl": 3.9
+      }
+    },
+    "TAO-1d/pullback_corto": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 2,
+        "direction": "both",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 3,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 11,
+        "wr": 18.2,
+        "pnl": -4.26,
+        "pf": 0.937,
+        "maxDD": 53.72,
+        "avgPnl": -0.387
+      }
+    },
+    "SOL-4h/falso_rompimiento": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3.5,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 75,
+        "wr": 25.3,
+        "pnl": -12.41,
+        "pf": 0.898,
+        "maxDD": 37.54,
+        "avgPnl": -0.165
+      }
+    },
+    "SOL-4h/envolvente": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 3.5,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 34,
+        "wr": 38.2,
+        "pnl": 17.31,
+        "pf": 1.338,
+        "maxDD": 13.93,
+        "avgPnl": 0.509
+      }
+    },
+    "SOL-4h/pinzas": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3.5,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 35,
+        "wr": 40,
+        "pnl": 25.47,
+        "pf": 1.59,
+        "maxDD": 18.48,
+        "avgPnl": 0.728
+      }
+    },
+    "SOL-4h/estrella": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 4,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 37,
+        "wr": 32.4,
+        "pnl": 39.09,
+        "pf": 1.678,
+        "maxDD": 22.6,
+        "avgPnl": 1.056
+      }
+    },
+    "SOL-4h/pullback_perfecto": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 2.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 93,
+        "wr": 29,
+        "pnl": -33.05,
+        "pf": 0.758,
+        "maxDD": 46.15,
+        "avgPnl": -0.355
+      }
+    },
+    "SOL-4h/pullback_largo": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 3,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 18,
+        "wr": 33.3,
+        "pnl": 1.32,
+        "pf": 1.061,
+        "maxDD": 17.13,
+        "avgPnl": 0.073
+      }
+    },
+    "SOL-4h/pullback_corto": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 2,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 41,
+        "wr": 24.4,
+        "pnl": -34.75,
+        "pf": 0.605,
+        "maxDD": 52.73,
+        "avgPnl": -0.848
+      }
+    },
+    "DOGE-4h/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 4,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 41,
+        "wr": 43.9,
+        "pnl": 33.09,
+        "pf": 1.34,
+        "maxDD": 41.81,
+        "avgPnl": 0.807
+      }
+    },
+    "DOGE-4h/envolvente": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 4,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 11,
+        "wr": 45.5,
+        "pnl": 29.25,
+        "pf": 2.234,
+        "maxDD": 10.04,
+        "avgPnl": 2.659
+      }
+    },
+    "DOGE-4h/pinzas": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 3,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 18,
+        "wr": 50,
+        "pnl": 41.92,
+        "pf": 2.847,
+        "maxDD": 13.86,
+        "avgPnl": 2.329
+      }
+    },
+    "DOGE-4h/estrella": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 2,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 29,
+        "wr": 37.9,
+        "pnl": 27.06,
+        "pf": 1.376,
+        "maxDD": 32.23,
+        "avgPnl": 0.933
+      }
+    },
+    "DOGE-4h/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 3,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 80,
+        "wr": 30,
+        "pnl": 35.41,
+        "pf": 1.267,
+        "maxDD": 30.39,
+        "avgPnl": 0.443
+      }
+    },
+    "DOGE-4h/pullback_largo": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 3.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 16,
+        "wr": 18.8,
+        "pnl": -6.4,
+        "pf": 0.847,
+        "maxDD": 19.24,
+        "avgPnl": -0.4
+      }
+    },
+    "DOGE-4h/pullback_corto": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 4,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 27,
+        "wr": 29.6,
+        "pnl": -36.99,
+        "pf": 0.61,
+        "maxDD": 39.97,
+        "avgPnl": -1.37
+      }
+    },
+    "NEAR-4h/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 4,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 94,
+        "wr": 30.9,
+        "pnl": 27.77,
+        "pf": 1.107,
+        "maxDD": 98.1,
+        "avgPnl": 0.295
+      }
+    },
+    "NEAR-4h/envolvente": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 4,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 37,
+        "wr": 27,
+        "pnl": 21.92,
+        "pf": 1.282,
+        "maxDD": 29.88,
+        "avgPnl": 0.592
+      }
+    },
+    "NEAR-4h/pinzas": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 2,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 42,
+        "wr": 35.7,
+        "pnl": 20.52,
+        "pf": 1.191,
+        "maxDD": 33.74,
+        "avgPnl": 0.489
+      }
+    },
+    "NEAR-4h/estrella": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 2,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 60,
+        "wr": 41.7,
+        "pnl": 79.83,
+        "pf": 1.833,
+        "maxDD": 28.57,
+        "avgPnl": 1.331
+      }
+    },
+    "NEAR-4h/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 3.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 73,
+        "wr": 28.8,
+        "pnl": 1.62,
+        "pf": 1.008,
+        "maxDD": 74.77,
+        "avgPnl": 0.022
+      }
+    },
+    "NEAR-4h/pullback_largo": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 2.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 34,
+        "wr": 44.1,
+        "pnl": 22.43,
+        "pf": 1.402,
+        "maxDD": 19.55,
+        "avgPnl": 0.66
+      }
+    },
+    "NEAR-4h/pullback_corto": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 4,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 46,
+        "wr": 21.7,
+        "pnl": -34.88,
+        "pf": 0.77,
+        "maxDD": 45.79,
+        "avgPnl": -0.758
+      }
+    },
+    "ARB-4h/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 4,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 75,
+        "wr": 38.7,
+        "pnl": 65.31,
+        "pf": 1.43,
+        "maxDD": 30.01,
+        "avgPnl": 0.871
+      }
+    },
+    "ARB-4h/envolvente": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 4,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 15,
+        "wr": 53.3,
+        "pnl": 17.24,
+        "pf": 1.451,
+        "maxDD": 24.82,
+        "avgPnl": 1.149
+      }
+    },
+    "ARB-4h/pinzas": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 14,
+        "wr": 50,
+        "pnl": 19.76,
+        "pf": 2.081,
+        "maxDD": 11.35,
+        "avgPnl": 1.411
+      }
+    },
+    "ARB-4h/estrella": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 2,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 9,
+        "wr": 77.8,
+        "pnl": 39.93,
+        "pf": 6.049,
+        "maxDD": 4.55,
+        "avgPnl": 4.437
+      }
+    },
+    "ARB-4h/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 2.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 34,
+        "wr": 41.2,
+        "pnl": 52.5,
+        "pf": 2.292,
+        "maxDD": 16.99,
+        "avgPnl": 1.544
+      }
+    },
+    "ARB-4h/pullback_largo": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 2,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 13,
+        "wr": 23.1,
+        "pnl": -1.23,
+        "pf": 0.944,
+        "maxDD": 17.75,
+        "avgPnl": -0.095
+      }
+    },
+    "ARB-4h/pullback_corto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 4,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 23,
+        "wr": 39.1,
+        "pnl": 34.56,
+        "pf": 1.566,
+        "maxDD": 27.4,
+        "avgPnl": 1.503
+      }
+    },
+    "TIA-4h/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 3,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 105,
+        "wr": 27.6,
+        "pnl": 18.35,
+        "pf": 1.087,
+        "maxDD": 51.42,
+        "avgPnl": 0.175
+      }
+    },
+    "TIA-4h/envolvente": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 4,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 37,
+        "wr": 29.7,
+        "pnl": 18.33,
+        "pf": 1.195,
+        "maxDD": 28.6,
+        "avgPnl": 0.496
+      }
+    },
+    "TIA-4h/pinzas": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 15,
+        "wr": 13.3,
+        "pnl": -12.67,
+        "pf": 0.652,
+        "maxDD": 19.61,
+        "avgPnl": -0.845
+      }
+    },
+    "TIA-4h/estrella": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 40,
+        "wr": 35,
+        "pnl": 69.4,
+        "pf": 1.977,
+        "maxDD": 17.42,
+        "avgPnl": 1.735
+      }
+    },
+    "TIA-4h/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 2,
+        "direction": "both",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 3,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 73,
+        "wr": 31.5,
+        "pnl": 33.87,
+        "pf": 1.186,
+        "maxDD": 84.33,
+        "avgPnl": 0.464
+      }
+    },
+    "TIA-4h/pullback_largo": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 2,
+        "direction": "both",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 3,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 39,
+        "wr": 48.7,
+        "pnl": 107.09,
+        "pf": 2.23,
+        "maxDD": 26.27,
+        "avgPnl": 2.746
+      }
+    },
+    "TIA-4h/pullback_corto": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 4,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 55,
+        "wr": 23.6,
+        "pnl": -2.17,
+        "pf": 0.986,
+        "maxDD": 86.16,
+        "avgPnl": -0.039
+      }
+    },
+    "BTC-4h/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 2.5,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 111,
+        "wr": 31.5,
+        "pnl": 15.96,
+        "pf": 1.151,
+        "maxDD": 29.81,
+        "avgPnl": 0.144
+      }
+    },
+    "BTC-4h/envolvente": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 2.5,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 72,
+        "wr": 34.7,
+        "pnl": 12.36,
+        "pf": 1.17,
+        "maxDD": 11.78,
+        "avgPnl": 0.172
+      }
+    },
+    "BTC-4h/pinzas": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 4,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 18,
+        "wr": 16.7,
+        "pnl": -8.76,
+        "pf": 0.349,
+        "maxDD": 9.27,
+        "avgPnl": -0.487
+      }
+    },
+    "BTC-4h/estrella": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 3,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 55,
+        "wr": 41.8,
+        "pnl": 10.34,
+        "pf": 1.182,
+        "maxDD": 23.27,
+        "avgPnl": 0.188
+      }
+    },
+    "BTC-4h/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 2.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 116,
+        "wr": 31.9,
+        "pnl": 6.94,
+        "pf": 1.08,
+        "maxDD": 15.93,
+        "avgPnl": 0.06
+      }
+    },
+    "BTC-4h/pullback_largo": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 4,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 36,
+        "wr": 33.3,
+        "pnl": 28.8,
+        "pf": 2.127,
+        "maxDD": 9.55,
+        "avgPnl": 0.8
+      }
+    },
+    "BTC-4h/pullback_corto": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 2.5,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 70,
+        "wr": 38.6,
+        "pnl": -3.29,
+        "pf": 0.959,
+        "maxDD": 20.34,
+        "avgPnl": -0.047
+      }
+    },
+    "ETH-4h/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 3.5,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 72,
+        "wr": 37.5,
+        "pnl": 17.1,
+        "pf": 1.143,
+        "maxDD": 30.5,
+        "avgPnl": 0.238
+      }
+    },
+    "ETH-4h/envolvente": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 3.5,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 47,
+        "wr": 40.4,
+        "pnl": 21.9,
+        "pf": 1.382,
+        "maxDD": 19.16,
+        "avgPnl": 0.466
+      }
+    },
+    "ETH-4h/pinzas": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 2,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 48,
+        "wr": 45.8,
+        "pnl": 59.46,
+        "pf": 2.021,
+        "maxDD": 18.19,
+        "avgPnl": 1.239
+      }
+    },
+    "ETH-4h/estrella": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 3.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 33,
+        "wr": 51.5,
+        "pnl": 56.38,
+        "pf": 2.423,
+        "maxDD": 16.21,
+        "avgPnl": 1.709
+      }
+    },
+    "ETH-4h/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 3.5,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 44,
+        "wr": 45.5,
+        "pnl": 41.53,
+        "pf": 1.602,
+        "maxDD": 17.53,
+        "avgPnl": 0.944
+      }
+    },
+    "ETH-4h/pullback_largo": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 2,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 75,
+        "wr": 33.3,
+        "pnl": -1.09,
+        "pf": 0.989,
+        "maxDD": 29.18,
+        "avgPnl": -0.015
+      }
+    },
+    "ETH-4h/pullback_corto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 3.5,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 47,
+        "wr": 38.3,
+        "pnl": 12.12,
+        "pf": 1.131,
+        "maxDD": 24.95,
+        "avgPnl": 0.258
+      }
+    },
+    "ZEC-4h/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 0.5,
+        "minStopPct": 1,
+        "rTarget": 4,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 94,
+        "wr": 34,
+        "pnl": 139.89,
+        "pf": 1.658,
+        "maxDD": 41.06,
+        "avgPnl": 1.488
+      }
+    },
+    "ZEC-4h/envolvente": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 3,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 24,
+        "wr": 45.8,
+        "pnl": 97.09,
+        "pf": 4.45,
+        "maxDD": 6.93,
+        "avgPnl": 4.045
+      }
+    },
+    "ZEC-4h/pinzas": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 3,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 19,
+        "wr": 36.8,
+        "pnl": 56.28,
+        "pf": 2.426,
+        "maxDD": 15.33,
+        "avgPnl": 2.962
+      }
+    },
+    "ZEC-4h/estrella": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 17,
+        "wr": 35.3,
+        "pnl": 26.3,
+        "pf": 1.653,
+        "maxDD": 20.23,
+        "avgPnl": 1.547
+      }
+    },
+    "ZEC-4h/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 3.5,
+        "timeoutCandles": 30
+      },
+      "metrics": {
+        "n": 7,
+        "wr": 28.6,
+        "pnl": 34.53,
+        "pf": 1.607,
+        "maxDD": 32.98,
+        "avgPnl": 4.933
+      }
+    },
+    "ZEC-4h/pullback_largo": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 3.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 8,
+        "wr": 37.5,
+        "pnl": 77.87,
+        "pf": 3.019,
+        "maxDD": 14.82,
+        "avgPnl": 9.733
+      }
+    },
+    "ZEC-4h/pullback_corto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 1.5,
+        "minStopPct": 2,
+        "rTarget": 3.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 5,
+        "wr": 40,
+        "pnl": 42.24,
+        "pf": 2.628,
+        "maxDD": 14.09,
+        "avgPnl": 8.449
+      }
+    },
+    "TAO-4h/falso_rompimiento": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 77,
+        "wr": 22.1,
+        "pnl": 8.57,
+        "pf": 1.055,
+        "maxDD": 70.5,
+        "avgPnl": 0.111
+      }
+    },
+    "TAO-4h/envolvente": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 2,
+        "minStopPct": 3.5,
+        "rTarget": 2,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 51,
+        "wr": 45.1,
+        "pnl": 45.21,
+        "pf": 1.474,
+        "maxDD": 18.56,
+        "avgPnl": 0.887
+      }
+    },
+    "TAO-4h/pinzas": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 2,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 2,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 17,
+        "wr": 47.1,
+        "pnl": 32.67,
+        "pf": 2.681,
+        "maxDD": 6.67,
+        "avgPnl": 1.921
+      }
+    },
+    "TAO-4h/estrella": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 3,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 13,
+        "wr": 30.8,
+        "pnl": 2.6,
+        "pf": 1.115,
+        "maxDD": 18.1,
+        "avgPnl": 0.2
+      }
+    },
+    "TAO-4h/pullback_perfecto": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "longs_only",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 3.5,
+        "timeoutCandles": 50
+      },
+      "metrics": {
+        "n": 61,
+        "wr": 27.9,
+        "pnl": 34.72,
+        "pf": 1.287,
+        "maxDD": 29.19,
+        "avgPnl": 0.569
+      }
+    },
+    "TAO-4h/pullback_largo": {
+      "status": "profitable",
+      "bestConfig": {
+        "minConvergence": 0,
+        "direction": "both",
+        "atrFloorMult": 1,
+        "minStopPct": 1.5,
+        "rTarget": 2.5,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 47,
+        "wr": 48.9,
+        "pnl": 97.73,
+        "pf": 2.368,
+        "maxDD": 25.27,
+        "avgPnl": 2.079
+      }
+    },
+    "TAO-4h/pullback_corto": {
+      "status": "unprofitable",
+      "bestConfig": {
+        "minConvergence": 3,
+        "direction": "longs_only",
+        "atrFloorMult": 0,
+        "minStopPct": 0,
+        "rTarget": 3,
+        "timeoutCandles": 20
+      },
+      "metrics": {
+        "n": 39,
+        "wr": 28.2,
+        "pnl": -39,
+        "pf": 0.682,
+        "maxDD": 87.33,
+        "avgPnl": -1
+      }
+    }
+  }
+}
